@@ -22,7 +22,7 @@ My journey in computer science has led me to develop a passion for cybersecurity
 | MITRE ATT&CK Mapping and Counter Threat Intelligence     | <a href="https://drive.google.com/file/d/1mYMia4JiKYuY7dY2IZVSC4dSmtfGM0xv/view?usp=drive_link">CTI Mapping and Mitigation</a>|
 | Microsoft Entra ID Monitoring with Splunk      |<a href="https://medium.com/@tho.sean01/entra-id-monitoring-thm-walk-through-guide-2da7039e1a5a"> Entra ID Monitoring with Splunk SIEM</a>|
 | Network Discovery Detection                    | <a href="https://medium.com/@tho.sean01/network-discovery-detection-21c5e40c862c">Network Discovery Detection | THM Walkthrough</a>
-
+| Technical Controls and Risk Analyst Framework Remediation | <a href="https://drive.google.com/file/d/1bd9lrDsMclnqJ3-XU_QlXRTMdmlPMHw-/view">Apex Manufacturing IT/OT Convergence and Resilience Strategy </a>|
 
 
 ## Tools
